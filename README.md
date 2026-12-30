@@ -86,7 +86,6 @@
 | 🥉 | **YC Moss Hackathon** | **3rd prize** |
 | 🥉 | **CSI Web Hackathon** | **3rd place** |
 | 🎯 | **HackBLR 2026** · National Level | **Finalist** (with *Legal Saathi*) |
-| 🎯 | **Cypher Quest 2026** · DSATM | **Finalist** · Top 8 |
 | 🧩 | **GeeksforGeeks** · TOCE Campus | **Top 30** in GFG TOCE Campus · **200+** DSA problems solved |
 
 </div>
