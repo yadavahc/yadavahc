@@ -3,10 +3,10 @@
 <div align="center">
 
 <a href="https://portfolio-yadava-hc.vercel.app">
-  <img src="./assets/hero-v5.svg" width="100%" alt="Yadava HC: Full Stack Developer, AI Builder, 4× Hackathon Winner"/>
+  <img src="./assets/hero-v6.svg" width="100%" alt="Yadava HC: Full Stack Developer, AI Builder, 6× Hackathon Winner"/>
 </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=800&color=A78BFA&center=true&vCenter=true&width=760&lines=Full+Stack+Developer+%E2%80%A2+AI+Builder+%E2%80%A2+4%C3%97+Hackathon+Winner;1st+Place+%E2%80%A2+upGrad+%C3%97+Hacktoberfest+National+Hackathon;MongoDB+%E2%80%A2+Express+%E2%80%A2+React+%E2%80%A2+Node+%2B+AI;4%C3%97+Hackathon+Winner+%E2%80%A2+10%C3%97+Hackathon+Finalist;200%2B+DSA+solved+%E2%80%A2+Top+30+GFG+TOCE+Campus;From+blank+repo+to+live+demo%2C+under+pressure" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=800&color=A78BFA&center=true&vCenter=true&width=760&lines=Full+Stack+Developer+%E2%80%A2+AI+Builder+%E2%80%A2+6%C3%97+Hackathon+Winner;1st+Place+%E2%80%A2+upGrad+%C3%97+Hacktoberfest+National+Hackathon;MongoDB+%E2%80%A2+Express+%E2%80%A2+React+%E2%80%A2+Node+%2B+AI;6%C3%97+Hackathon+Winner+%E2%80%A2+10%C3%97+Hackathon+Finalist;200%2B+DSA+solved+%E2%80%A2+Top+30+GFG+TOCE+Campus;From+blank+repo+to+live+demo%2C+under+pressure" alt="Typing intro"/>
 
 <br/>
 
@@ -26,7 +26,7 @@
 ## 📸 Hall of Fame
 
 <div align="center">
-  <img src="./assets/hall-of-fame-v14.svg" width="100%" alt="Animated highlights: upGrad × Hacktoberfest National Level Hackathon 1st place, OxyHack 2026 2nd prize, AI Agent Builders Award 2026, DevKreeda 2026 2nd prize, Cypher Quest 2026 finalist, Google Top Prompt Creator, CSI Web Development 3rd place"/>
+  <img src="./assets/hall-of-fame-v15.svg" width="100%" alt="Animated highlights: Resurrect 2026 1st place, upGrad × Hacktoberfest National Level Hackathon 1st place, Anveshan 2026 Ideation 1st place, OxyHack 2026 2nd prize, AI Agent Builders Award 2026, DevKreeda 2026 2nd prize, Cypher Quest 2026 finalist"/>
 </div>
 
 <details>
@@ -35,8 +35,15 @@
 
 <table>
 <tr>
+<td width="50%" align="center"><img src="./assets/photos/resurrect-2026-1st-place-solo.jpg" width="100%" alt="Holding the ₹30,000 winners cheque at the Resurrect 2026 hackathon"/><br/><sub><b>🥇 Resurrect 2026</b> · 1st Place · ₹30,000</sub></td>
+<td width="50%" align="center"><img src="./assets/photos/resurrect-2026-1st-place-group.jpg" width="100%" alt="Winners and runners-up with their prize cheques at Resurrect 2026"/><br/><sub><b>🏆 Resurrect 2026</b> · Team Tony Stark with the runners-up</sub></td>
+</tr>
+<tr>
 <td width="50%" align="center"><img src="./assets/photos/upgrad-hacktoberfest-1st-place-onstage.jpg" width="100%" alt="Team Tony Stark on stage with the 1st prize cheque at the upGrad × Hacktoberfest National Level Hackathon"/><br/><sub><b>🥇 upGrad × Hacktoberfest National Hackathon</b> · 1st Place</sub></td>
 <td width="50%" align="center"><img src="./assets/photos/upgrad-hacktoberfest-1st-prize-solo.jpg" width="100%" alt="Holding the Hack Day 1st prize cheque at upGrad School of Technology"/><br/><sub><b>🏆 Team Tony Stark</b> · Hack Day 1st Prize</sub></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><img src="./assets/photos/anveshan-ideation-2026-1st-place.jpg" width="80%" alt="Team Tony Stark with trophies and certificates at Ideation 2026, BIET Davanagere"/><br/><sub><b>🥇 Anveshan 2026 · Ideation</b> · 1st Place · ₹30,000</sub></td>
 </tr>
 <tr>
 <td width="50%" align="center"><img src="./assets/photos/oxyhack-ceremony.jpg" width="100%" alt="OxyHack 2026 prize ceremony on stage"/><br/><sub><b>🎤 OxyHack 2026</b> · prize ceremony</sub></td>
@@ -61,14 +68,16 @@
 ## 🏆 Trophy Cabinet
 
 <div align="center">
-  <img src="./assets/scoreboard-v5.svg" width="100%" alt="Achievement scoreboard"/>
+  <img src="./assets/scoreboard-v6.svg" width="100%" alt="Achievement scoreboard"/>
 </div>
 
 <div align="center">
 
 | | Competition | Result |
 |:-:|:--|:--|
+| 🥇 | **Resurrect 2026** · 24-hour National Level Hackathon · Vivekananda College of Engineering, Puttur | **1st place** among 800+ participants from 200+ teams across India · **₹30,000** cash prize (Team *Tony Stark*) |
 | 🥇 | **upGrad × Hacktoberfest National Level Hackathon** · Hack Day 2026 | **1st place** among 350+ participants (Team *Tony Stark*) |
+| 🥇 | **Anveshan 2026 · Ideation** · 24-hour National Level Hackathon · Anveshan × BIET, Davanagere | **1st place** among 500+ participants from 130+ teams · **₹30,000** cash prize (Team *Tony Stark*) |
 | 🥇 | **India's First AI Agent Builders Award 2026** | **Winner** · Most Impactful Use Case (with *Arya*) |
 | ✨ | **Google Gemini** · Student Ambassador Program | **Top Prompt Creator** · Pitch Night Edition |
 | 🥈 | **OxyHack 2026** | **2nd place** among 500+ participants (with *WattWatch*) |
@@ -81,31 +90,6 @@
 | 🧩 | **GeeksforGeeks** · TOCE Campus | **Top 30** in GFG TOCE Campus · **200+** DSA problems solved |
 
 </div>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-## 🚀 Flagship Builds
-
-<p align="center">
-  <a href="https://github.com/yadavahc/Campus-Mithra"><img src="./assets/card-campusmithra.svg" width="100%" alt="Campus Mithra: multilingual voice AI campus guide, 1st place at the upGrad × Hacktoberfest National Hackathon"/></a>
-  <br/>
-  <a href="https://first-hack-team-spy-sigma.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-34D399?style=flat-square&logo=vercel&logoColor=black" alt="Campus Mithra live demo"/></a>
-  <a href="https://github.com/yadavahc/Campus-Mithra"><img src="https://img.shields.io/badge/Source_Code-1E293B?style=flat-square&logo=github&logoColor=white" alt="Campus Mithra source"/></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/yadavahc/wattwatch"><img src="./assets/card-wattwatch.svg" width="100%" alt="WattWatch: AI-vision energy watchdog for smart campuses"/></a>
-  <br/>
-  <a href="https://wattwatch-lemon.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-FACC15?style=flat-square&logo=vercel&logoColor=black" alt="WattWatch live demo"/></a>
-  <a href="https://github.com/yadavahc/wattwatch"><img src="https://img.shields.io/badge/Source_Code-1E293B?style=flat-square&logo=github&logoColor=white" alt="WattWatch source"/></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/yadavahc/Hack-Blr"><img src="./assets/card-legalsaathi.svg" width="100%" alt="Legal Saathi: AI legal assistant in your language"/></a>
-  <br/>
-  <a href="https://hack-blr-seven.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-22D3EE?style=flat-square&logo=vercel&logoColor=black" alt="Legal Saathi live demo"/></a>
-  <a href="https://github.com/yadavahc/Hack-Blr"><img src="https://img.shields.io/badge/Source_Code-1E293B?style=flat-square&logo=github&logoColor=white" alt="Legal Saathi source"/></a>
-</p>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
@@ -130,7 +114,7 @@ Turns AI into working products: document understanding, smart dashboards and mul
 <td valign="top">
 
 ### ⏱️ Zero-to-Demo Speed
-Takes ideas from a blank repo to a live, judged product inside a hackathon window. That's how I became a **4× hackathon winner and 10× hackathon finalist**.
+Takes ideas from a blank repo to a live, judged product inside a hackathon window. That's how I became a **6× hackathon winner and 10× hackathon finalist**.
 
 </td>
 <td valign="top">
@@ -158,7 +142,7 @@ Object-Oriented Programming, Database Management Systems, Operating Systems and 
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🛠️ Arsenal
+## 🛠️ Tech Stack
 
 <div align="center">
 
